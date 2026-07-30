@@ -1,0 +1,69 @@
+{
+  "manifest_version": 2,
+  "name": "Tokyo Night Storm",
+  "version": "1.0.0",
+  "description": "Deep stormy grays and blues fused with cyan glows, purple midtones, and subtle red accents — a Thunderbird port of the Tokyo Night Storm Chrome theme.",
+  "author": "carlos@echenique.com",
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": "#1f2335",
+      "frame_inactive": "#1a1b26",
+
+      "tab_background_text": "#a9b1d6",
+      "tab_background_separator": "#414868",
+      "tab_selected": "#292e42",
+      "tab_line": "#7aa2f7",
+      "tab_loading": "#7dcfff",
+      "bookmark_text": "#c0caf5",
+
+      "toolbar": "#292e42",
+      "toolbar_text": "#c0caf5",
+      "toolbar_top_separator": "transparent",
+      "toolbar_bottom_separator": "#1a1b26",
+      "toolbar_vertical_separator": "#414868",
+
+      "toolbar_field": "#1a1b26",
+      "toolbar_field_text": "#c0caf5",
+      "toolbar_field_border": "#414868",
+      "toolbar_field_border_focus": "#7aa2f7",
+      "toolbar_field_focus": "#24283b",
+      "toolbar_field_text_focus": "#c0caf5",
+      "toolbar_field_highlight": "#7aa2f7",
+      "toolbar_field_highlight_text": "#1a1b26",
+
+      "icons": "#a9b1d6",
+      "icons_attention": "#f7768e",
+      "button_background_hover": "rgba(122, 162, 247, 0.25)",
+      "button_background_active": "rgba(122, 162, 247, 0.4)",
+
+      "popup": "#1f2335",
+      "popup_text": "#c0caf5",
+      "popup_border": "#414868",
+      "popup_highlight": "#292e42",
+      "popup_highlight_text": "#c0caf5",
+
+      "sidebar": "#1a1b26",
+      "sidebar_text": "#c0caf5",
+      "sidebar_border": "#414868",
+      "sidebar_highlight": "#7aa2f7",
+      "sidebar_highlight_text": "#1a1b26",
+      "sidebar_highlight_border": "#7aa2f7",
+
+      "toolbar_field_separator": "#414868"
+    },
+    "properties": {
+      "color_scheme": "dark",
+      "content_color_scheme": "dark"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "tokyo-night-storm-thunderbird@echenique.com",
+      "strict_min_version": "102.0"
+    }
+  }
+}
