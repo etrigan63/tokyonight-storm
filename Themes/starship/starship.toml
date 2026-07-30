@@ -1,0 +1,102 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+format = """
+[░▒▓](#7dcfff)\
+$os\
+[](bg:#7aa2f7 fg:#7dcfff)\
+$directory\
+[](fg:#7aa2f7 bg:#292e42)\
+$git_branch\
+$git_status\
+[](fg:#292e42 bg:#24283b)\
+$nodejs\
+$bun\
+$rust\
+$golang\
+$php\
+[](fg:#24283b bg:#1f2335)\
+$time\
+[ ](fg:#1f2335)\
+\n$character"""
+
+[directory]
+style = "fg:#1f2335 bg:#7aa2f7"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[directory.substitutions]
+"Documents" = "󰈙 "
+"Downloads" = " "
+"Music" = " "
+"Pictures" = " "
+
+[git_branch]
+symbol = ""
+style = "bg:#292e42"
+format = '[[ $symbol $branch ](fg:#7aa2f7 bg:#292e42)]($style)'
+
+[git_status]
+style = "bg:#292e42"
+format = '[[($all_status$ahead_behind )](fg:#7aa2f7 bg:#292e42)]($style)'
+
+[nodejs]
+symbol = ""
+style = "bg:#24283b"
+format = '[[ $symbol ($version) ](fg:#7aa2f7 bg:#24283b)]($style)'
+
+[bun]
+symbol = ""
+style = "bg:#24283b"
+format = '[[ $symbol ($version) ](fg:#7aa2f7 bg:#24283b)]($style)'
+
+[rust]
+symbol = ""
+style = "bg:#24283b"
+format = '[[ $symbol ($version) ](fg:#7aa2f7 bg:#24283b)]($style)'
+
+[golang]
+symbol = ""
+style = "bg:#24283b"
+format = '[[ $symbol ($version) ](fg:#7aa2f7 bg:#24283b)]($style)'
+
+[php]
+symbol = ""
+style = "bg:#24283b"
+format = '[[ $symbol ($version) ](fg:#7aa2f7 bg:#24283b)]($style)'
+
+[time]
+disabled = false
+time_format = "%R" # Hour:Minute Format
+style = "bg:#1f2335"
+format = '[[  $time ](fg:#a9b1d6 bg:#1f2335)]($style)'
+
+[os]
+style = "bg:#7dcfff fg:#1f2335"
+format = "[ $symbol ]($style)"
+disabled = false
+
+[os.symbols]
+Windows = "󰍲"
+Ubuntu = "󰕈"
+SUSE = ""
+Raspbian = "󰐿"
+Mint = "󰣭"
+Macos = "󰀵"
+Manjaro = ""
+Linux = "󰌽"
+Gentoo = "󰣨"
+Fedora = "󰣛"
+Alpine = ""
+Amazon = ""
+Android = ""
+AOSC = ""
+Arch = "󰣇"
+CachyOS = "󰣇"
+Artix = "󰣇"
+EndeavourOS = ""
+CentOS = ""
+Debian = "󰣚"
+Redhat = "󱄛"
+RedHatEnterprise = "󱄛"
+Pop = ""
