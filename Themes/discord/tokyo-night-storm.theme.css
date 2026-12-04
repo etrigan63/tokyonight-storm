@@ -1,0 +1,584 @@
+/**
+ * @name Tokyo Night Storm
+ * @author carlos@echenique.com
+ * @description Deep stormy grays and blues fused with cyan glows, purple midtones, electric blue accents and subtle red pops.
+ * @version 1.0.0
+ */
+
+/* ==========================================================================
+   Tokyo Night Storm for BetterDiscord
+   --------------------------------------------------------------------------
+   Palette ported from the Tokyo Night Storm Firefox / Thunderbird themes.
+
+     darkest background   #16161e   (guild rail, deepest wells)
+     frame / base         #1a1b26
+     panel                #1f2335
+     surface              #24283b
+     surface highlight    #292e42
+     borders              #414868
+     comments / muted     #565f89
+     foreground           #c0caf5
+     secondary text       #a9b1d6
+     blue                 #7aa2f7
+     cyan                 #7dcfff
+     purple               #bb9af7
+     red                  #f7768e
+     green                #9ece6a
+     orange               #ff9e64
+     yellow               #e0af68
+
+   Discord renames and adds design tokens over time, so this theme sets both
+   the legacy variables still used across most of the client and the newer
+   "base/surface/text/interactive" tokens. Missing variables are harmless.
+   ========================================================================== */
+
+:root,
+.theme-dark,
+.theme-darker,
+.theme-midnight {
+  /* ---------------------------------------------------------------------- */
+  /* Palette                                                                */
+  /* ---------------------------------------------------------------------- */
+  --tns-bg-darkest: #16161e;
+  --tns-bg-dark: #1a1b26;
+  --tns-bg: #1f2335;
+  --tns-bg-light: #24283b;
+  --tns-bg-highlight: #292e42;
+  --tns-border: #414868;
+  --tns-comment: #565f89;
+  --tns-fg: #c0caf5;
+  --tns-fg-dark: #a9b1d6;
+  --tns-blue: #7aa2f7;
+  --tns-cyan: #7dcfff;
+  --tns-purple: #bb9af7;
+  --tns-red: #f7768e;
+  --tns-green: #9ece6a;
+  --tns-orange: #ff9e64;
+  --tns-yellow: #e0af68;
+
+  /* ---------------------------------------------------------------------- */
+  /* Base backgrounds (legacy tokens)                                       */
+  /* ---------------------------------------------------------------------- */
+  --background-primary: var(--tns-bg-dark);
+  --background-primary-alt: var(--tns-bg-dark);
+  --background-secondary: var(--tns-bg);
+  --background-secondary-alt: var(--tns-bg-dark);
+  --background-tertiary: var(--tns-bg-darkest);
+  --background-accent: var(--tns-bg-highlight);
+  --background-floating: var(--tns-bg);
+  --background-nested-floating: var(--tns-bg);
+  --background-mobile-primary: var(--tns-bg-dark);
+  --background-mobile-secondary: var(--tns-bg);
+  --background-modifier-hover: rgba(122, 162, 247, 0.08);
+  --background-modifier-active: rgba(122, 162, 247, 0.14);
+  --background-modifier-selected: rgba(122, 162, 247, 0.2);
+  --background-modifier-accent: rgba(65, 72, 104, 0.48);
+  --background-mentioned: rgba(122, 162, 247, 0.1);
+  --background-mentioned-hover: rgba(122, 162, 247, 0.16);
+  --background-message-hover: rgba(192, 202, 245, 0.03);
+  --background-message-highlight: rgba(122, 162, 247, 0.12);
+  --background-message-highlight-hover: rgba(122, 162, 247, 0.16);
+  --background-message-automod: rgba(247, 118, 142, 0.08);
+  --background-message-automod-hover: rgba(247, 118, 142, 0.14);
+  --background-message-mentions: rgba(187, 154, 247, 0.14);
+  --background-help-warning: rgba(224, 175, 104, 0.1);
+  --background-help-info: rgba(125, 207, 255, 0.1);
+  --background-brand: var(--tns-blue);
+  --background-code: var(--tns-bg);
+  --background-code-addition: rgba(158, 206, 106, 0.12);
+  --background-code-deletion: rgba(247, 118, 142, 0.12);
+  --background-checkbox: var(--tns-bg-highlight);
+
+  /* ---------------------------------------------------------------------- */
+  /* Base backgrounds (newer tokens)                                        */
+  /* ---------------------------------------------------------------------- */
+  --bg-base-primary: var(--tns-bg-dark);
+  --bg-base-secondary: var(--tns-bg);
+  --bg-base-tertiary: var(--tns-bg-darkest);
+  --bg-base-lowest: var(--tns-bg-darkest);
+  --bg-base-lower: var(--tns-bg-dark);
+  --bg-base-low: var(--tns-bg-dark);
+  --bg-surface-overlay: var(--tns-bg);
+  --bg-surface-overlay-tmp: var(--tns-bg);
+  --bg-surface-raised: var(--tns-bg-light);
+  --bg-surface-high: var(--tns-bg-light);
+  --bg-surface-higher: var(--tns-bg-highlight);
+  --bg-surface-highest: var(--tns-bg-highlight);
+  --bg-surface-selected: var(--tns-bg-highlight);
+  --bg-scrim: rgba(22, 22, 30, 0.72);
+  --bg-brand: var(--tns-blue);
+  --bg-brand-hover: #8fb2f9;
+  --bg-scrollbar-track: transparent;
+  --bg-scrollbar-thumb: var(--tns-border);
+
+  /* ---------------------------------------------------------------------- */
+  /* Text                                                                   */
+  /* ---------------------------------------------------------------------- */
+  --text-normal: var(--tns-fg);
+  --text-primary: var(--tns-fg);
+  --text-secondary: var(--tns-fg-dark);
+  --text-tertiary: var(--tns-comment);
+  --text-strong: var(--tns-fg);
+  --text-default: var(--tns-fg);
+  --text-subtle: var(--tns-fg-dark);
+  --text-muted: var(--tns-comment);
+  --text-link: var(--tns-cyan);
+  --text-link-low-saturation: #6cb8d8;
+  --text-brand: var(--tns-blue);
+  --text-positive: var(--tns-green);
+  --text-feedback-positive: var(--tns-green);
+  --text-warning: var(--tns-yellow);
+  --text-feedback-warning: var(--tns-yellow);
+  --text-danger: var(--tns-red);
+  --text-feedback-critical: var(--tns-red);
+  --text-feedback-info: var(--tns-cyan);
+  --text-feedback-neutral: var(--tns-fg-dark);
+  --text-on-brand: var(--tns-bg-darkest);
+
+  --header-primary: var(--tns-fg);
+  --header-secondary: var(--tns-fg-dark);
+  --header-tertiary: var(--tns-comment);
+  --channels-default: var(--tns-fg-dark);
+  --channel-icon: var(--tns-fg-dark);
+  --channel-text-area-placeholder: var(--tns-comment);
+  --placeholder-text: var(--tns-comment);
+  --input-placeholder-text: var(--tns-comment);
+
+  /* ---------------------------------------------------------------------- */
+  /* Interactive                                                            */
+  /* ---------------------------------------------------------------------- */
+  --interactive-normal: var(--tns-fg-dark);
+  --interactive-hover: var(--tns-fg);
+  --interactive-active: #ffffff;
+  --interactive-muted: var(--tns-comment);
+  --interactive-icon-default: var(--tns-fg-dark);
+  --interactive-icon-hover: var(--tns-fg);
+  --interactive-icon-active: #ffffff;
+  --interactive-text-default: var(--tns-fg-dark);
+  --interactive-text-hover: var(--tns-fg);
+  --interactive-text-active: #ffffff;
+  --interactive-background-hover: rgba(122, 162, 247, 0.08);
+  --interactive-background-active: rgba(122, 162, 247, 0.14);
+  --interactive-background-selected: rgba(122, 162, 247, 0.2);
+
+  /* ---------------------------------------------------------------------- */
+  /* Borders and shadows                                                    */
+  /* ---------------------------------------------------------------------- */
+  --border-subtle: rgba(65, 72, 104, 0.48);
+  --border-strong: var(--tns-border);
+  --border-muted: rgba(65, 72, 104, 0.32);
+  --border-color: var(--tns-border);
+  --shadow-border: 0 0 0 1px var(--tns-border);
+  --shadow-border-filter: drop-shadow(0 0 1px var(--tns-border));
+  --shadow-low: 0 2px 6px rgba(0, 0, 0, 0.36);
+  --shadow-medium: 0 4px 12px rgba(0, 0, 0, 0.42);
+  --shadow-high: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-very-high: 0 16px 48px rgba(0, 0, 0, 0.6);
+  --elevation-low: 0 1px 0 rgba(22, 22, 30, 0.5), 0 1.5px 0 rgba(22, 22, 30, 0.3),
+    0 2px 0 rgba(22, 22, 30, 0.2);
+  --elevation-medium: 0 4px 12px rgba(0, 0, 0, 0.42);
+  --elevation-high: 0 8px 24px rgba(0, 0, 0, 0.5);
+
+  /* ---------------------------------------------------------------------- */
+  /* Brand / accent                                                         */
+  /* ---------------------------------------------------------------------- */
+  --brand-experiment: var(--tns-blue);
+  --brand-experiment-100: #e3ecfe;
+  --brand-experiment-130: #dbe6fd;
+  --brand-experiment-160: #d2e0fc;
+  --brand-experiment-200: #c9dafc;
+  --brand-experiment-230: #c0d4fb;
+  --brand-experiment-260: #b7cefb;
+  --brand-experiment-300: #aec8fa;
+  --brand-experiment-330: #a5c1fa;
+  --brand-experiment-360: #9cbaf9;
+  --brand-experiment-400: #93b4f9;
+  --brand-experiment-430: #8aadf8;
+  --brand-experiment-460: #81a7f8;
+  --brand-experiment-500: var(--tns-blue);
+  --brand-experiment-530: #7096e4;
+  --brand-experiment-560: #678ad1;
+  --brand-experiment-600: #5e7ebe;
+  --brand-experiment-630: #5572ab;
+  --brand-experiment-660: #4c6698;
+  --brand-experiment-700: #435a85;
+  --brand-experiment-730: #3a4e72;
+  --brand-experiment-760: #31425f;
+  --brand-experiment-800: #28364c;
+  --brand-experiment-830: #1f2a39;
+  --brand-experiment-860: #161e26;
+  --brand-experiment-900: #0d1213;
+  --brand-100: #e3ecfe;
+  --brand-260: #b7cefb;
+  --brand-360: #9cbaf9;
+  --brand-460: #81a7f8;
+  --brand-500: var(--tns-blue);
+  --brand-560: #678ad1;
+  --brand-600: #5e7ebe;
+  --brand-700: #435a85;
+  --brand-800: #28364c;
+  --brand-900: #0d1213;
+  --brand-experiment-05a: rgba(122, 162, 247, 0.05);
+  --brand-experiment-10a: rgba(122, 162, 247, 0.1);
+  --brand-experiment-15a: rgba(122, 162, 247, 0.15);
+  --brand-experiment-20a: rgba(122, 162, 247, 0.2);
+  --brand-experiment-25a: rgba(122, 162, 247, 0.25);
+  --brand-experiment-30a: rgba(122, 162, 247, 0.3);
+  --brand-experiment-40a: rgba(122, 162, 247, 0.4);
+  --brand-experiment-50a: rgba(122, 162, 247, 0.5);
+  --brand-experiment-60a: rgba(122, 162, 247, 0.6);
+
+  /* ---------------------------------------------------------------------- */
+  /* Inputs                                                                 */
+  /* ---------------------------------------------------------------------- */
+  --channeltextarea-background: var(--tns-bg-light);
+  --channel-text-area-background: var(--tns-bg-light);
+  --input-background: var(--tns-bg-light);
+  --input-background-hover: var(--tns-bg-highlight);
+  --input-background-focus: var(--tns-bg-highlight);
+  --input-default-background: var(--tns-bg-light);
+  --input-focused-background: var(--tns-bg-highlight);
+  --input-border: var(--tns-border);
+  --input-focused-border: var(--tns-blue);
+  --deprecated-text-input-bg: var(--tns-bg-dark);
+  --deprecated-text-input-border: var(--tns-border);
+  --deprecated-text-input-border-hover: #4c5474;
+  --deprecated-text-input-border-disabled: rgba(65, 72, 104, 0.4);
+  --deprecated-text-input-prefix: var(--tns-comment);
+  --deprecated-quickswitcher-input-background: var(--tns-bg-dark);
+
+  /* ---------------------------------------------------------------------- */
+  /* Cards, modals, popouts                                                 */
+  /* ---------------------------------------------------------------------- */
+  --modal-background: var(--tns-bg-dark);
+  --modal-footer-background: var(--tns-bg);
+  --activity-card-background: var(--tns-bg-light);
+  --deprecated-card-bg: var(--tns-bg-light);
+  --deprecated-card-editable-bg: var(--tns-bg);
+  --deprecated-store-bg: var(--tns-bg-dark);
+  --user-popout-background: var(--tns-bg);
+  --user-popout-background-header: var(--tns-bg-light);
+  --user-popout-background-body: var(--tns-bg);
+  --user-popout-background-thumbnail: var(--tns-bg-highlight);
+  --user-popout-border: var(--tns-border);
+  --user-popout-text: var(--tns-fg);
+  --user-popout-text-header: var(--tns-fg);
+  --user-popout-text-body: var(--tns-fg-dark);
+
+  /* ---------------------------------------------------------------------- */
+  /* Mentions, replies, unread                                              */
+  /* ---------------------------------------------------------------------- */
+  --mention-foreground: var(--tns-cyan);
+  --mention-background: rgba(122, 162, 247, 0.16);
+  --message-mentioned-background: rgba(122, 162, 247, 0.1);
+  --message-reply-background: rgba(187, 154, 247, 0.08);
+  --message-reply-border: var(--tns-purple);
+  --status-positive: var(--tns-green);
+  --status-positive-background: var(--tns-green);
+  --status-warning: var(--tns-yellow);
+  --status-warning-background: var(--tns-yellow);
+  --status-danger: var(--tns-red);
+  --status-danger-background: var(--tns-red);
+  --status-offline: var(--tns-comment);
+  --status-offline-background: var(--tns-comment);
+  --status-idle: var(--tns-yellow);
+  --status-idle-background: var(--tns-yellow);
+  --status-speaking: var(--tns-green);
+  --status-streaming: var(--tns-purple);
+  --status-dnd: var(--tns-red);
+  --online: var(--tns-green);
+  --idle: var(--tns-yellow);
+  --dnd: var(--tns-red);
+  --offline: var(--tns-comment);
+  --streaming: var(--tns-purple);
+  --spotify: var(--tns-green);
+
+  /* ---------------------------------------------------------------------- */
+  /* Misc                                                                   */
+  /* ---------------------------------------------------------------------- */
+  --guild-header-text-shadow: 0 1px 1px rgba(0, 0, 0, 0.4);
+  --focus-primary: var(--tns-cyan);
+  --info-positive-text: var(--tns-green);
+  --info-warning-text: var(--tns-yellow);
+  --info-danger-text: var(--tns-red);
+  --info-help-text: var(--tns-cyan);
+  --info-positive-background: rgba(158, 206, 106, 0.1);
+  --info-warning-background: rgba(224, 175, 104, 0.1);
+  --info-danger-background: rgba(247, 118, 142, 0.1);
+  --info-help-background: rgba(125, 207, 255, 0.1);
+  --scrollbar-auto-thumb: var(--tns-border);
+  --scrollbar-auto-track: transparent;
+  --scrollbar-thin-thumb: var(--tns-border);
+  --scrollbar-thin-track: transparent;
+  --custom-status-bubble-background: var(--tns-bg-light);
+  --custom-status-bubble-background-color: var(--tns-bg-light);
+}
+
+/* ==========================================================================
+   Chrome polish
+   ========================================================================== */
+
+/* Selection ---------------------------------------------------------------- */
+::selection {
+  background: rgba(122, 162, 247, 0.32);
+  color: #ffffff;
+}
+
+/* Scrollbars --------------------------------------------------------------- */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--tns-border);
+  background-clip: padding-box;
+  border: 3px solid transparent;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #4c5474;
+}
+
+::-webkit-scrollbar-thumb:active {
+  background-color: var(--tns-blue);
+}
+
+.thin::-webkit-scrollbar,
+[class*="thin"]::-webkit-scrollbar {
+  width: 8px;
+}
+
+.thin::-webkit-scrollbar-thumb,
+[class*="thin"]::-webkit-scrollbar-thumb {
+  border: 2px solid transparent;
+}
+
+/* Title bar ---------------------------------------------------------------- */
+[class*="titleBar"] {
+  background: var(--tns-bg-dark);
+}
+
+[class*="titleBar"] [class*="title"],
+[class*="titleBar"] [class*="subtitle"] {
+  color: var(--tns-fg-dark);
+}
+
+/* Guild rail and channel sidebar ------------------------------------------- */
+[class*="guilds"] {
+  background: var(--tns-bg-darkest);
+}
+
+[class*="sidebar"] [class*="container"] {
+  background: var(--tns-bg);
+}
+
+[class*="headerBar"],
+[class*="header-"] {
+  box-shadow: none;
+}
+
+/* Unread and selected channels --------------------------------------------- */
+[class*="newMessagesBar"],
+[class*="unreadBar"] {
+  background: var(--tns-blue);
+  color: var(--tns-bg-darkest);
+}
+
+[class*="numberBadge"] {
+  background: var(--tns-red);
+  color: var(--tns-bg-darkest);
+}
+
+/* Chat --------------------------------------------------------------------- */
+[class*="chat"] > [class*="content"] {
+  background: var(--tns-bg-dark);
+}
+
+[class*="messagesWrapper"] {
+  background: var(--tns-bg-dark);
+}
+
+[class*="markup"] code {
+  background: var(--tns-bg);
+  border: 1px solid rgba(65, 72, 104, 0.5);
+  color: var(--tns-cyan);
+}
+
+[class*="markup"] pre {
+  background: var(--tns-bg) !important;
+  border: 1px solid var(--tns-border);
+  border-radius: 6px;
+}
+
+[class*="markup"] pre code {
+  background: transparent;
+  border: 0;
+  color: var(--tns-fg);
+}
+
+[class*="markup"] blockquote {
+  border-left-color: var(--tns-purple);
+}
+
+[class*="markup"] a {
+  color: var(--tns-cyan);
+}
+
+[class*="markup"] a:hover {
+  color: var(--tns-blue);
+}
+
+/* Embeds and attachments --------------------------------------------------- */
+[class*="embedWrapper"],
+[class*="embedFull"],
+[class*="attachment"] {
+  border-color: var(--tns-border) !important;
+}
+
+[class*="embedFull"] {
+  background: var(--tns-bg) !important;
+  border-left-color: var(--tns-blue) !important;
+}
+
+/* Text input --------------------------------------------------------------- */
+[class*="channelTextArea"] {
+  background: var(--tns-bg-light);
+  border-radius: 8px;
+  border: 1px solid transparent;
+  transition: border-color 120ms ease;
+}
+
+[class*="channelTextArea"]:focus-within {
+  border-color: rgba(122, 162, 247, 0.6);
+}
+
+[class*="channelTextArea"] [class*="buttons"] {
+  color: var(--tns-fg-dark);
+}
+
+/* Buttons ------------------------------------------------------------------ */
+[class*="lookFilled"][class*="colorBrand"],
+[class*="button"][class*="colorBrand"] {
+  background: var(--tns-blue);
+  color: var(--tns-bg-darkest);
+}
+
+[class*="lookFilled"][class*="colorBrand"]:hover,
+[class*="button"][class*="colorBrand"]:hover {
+  background: #8fb2f9;
+}
+
+[class*="lookFilled"][class*="colorRed"],
+[class*="button"][class*="colorRed"] {
+  background: var(--tns-red);
+  color: var(--tns-bg-darkest);
+}
+
+[class*="lookFilled"][class*="colorGreen"],
+[class*="button"][class*="colorGreen"] {
+  background: var(--tns-green);
+  color: var(--tns-bg-darkest);
+}
+
+/* Switches and checkboxes -------------------------------------------------- */
+[class*="switch"] [class*="checked"] {
+  background-color: var(--tns-blue) !important;
+}
+
+[class*="checkbox"] [class*="checked"] {
+  background-color: var(--tns-blue) !important;
+}
+
+/* Tooltips ----------------------------------------------------------------- */
+[class*="tooltip"] {
+  background: var(--tns-bg-highlight) !important;
+  color: var(--tns-fg) !important;
+  box-shadow: var(--shadow-medium);
+}
+
+[class*="tooltip"] [class*="tooltipPointer"] {
+  border-top-color: var(--tns-bg-highlight) !important;
+}
+
+/* Modals and popouts ------------------------------------------------------- */
+[class*="modal"] [class*="root"],
+[class*="popout"] {
+  box-shadow: var(--shadow-high);
+}
+
+[class*="root"] > [class*="modal"],
+[class*="modal"] [class*="content"] {
+  border-radius: 8px;
+}
+
+/* Mention pills ------------------------------------------------------------ */
+[class*="messageContent"] [class*="mention"],
+[class*="markup"] [class*="mention"] {
+  background: rgba(122, 162, 247, 0.18);
+  color: var(--tns-cyan);
+  border-radius: 3px;
+  transition: background 80ms ease, color 80ms ease;
+}
+
+[class*="messageContent"] [class*="mention"]:hover,
+[class*="markup"] [class*="mention"]:hover {
+  background: var(--tns-blue);
+  color: var(--tns-bg-darkest);
+}
+
+/* Bot / role tags ---------------------------------------------------------- */
+[class*="botTag"] {
+  background: var(--tns-blue) !important;
+  color: var(--tns-bg-darkest) !important;
+}
+
+[class*="botTag"] [class*="botTagVerified"] {
+  color: var(--tns-bg-darkest);
+}
+
+/* Typing indicator --------------------------------------------------------- */
+[class*="typing"] {
+  color: var(--tns-fg-dark);
+}
+
+[class*="typing"] [class*="dots"] {
+  color: var(--tns-cyan);
+}
+
+/* Voice users -------------------------------------------------------------- */
+[class*="voiceUser"] [class*="speaking"] {
+  border-color: var(--tns-green) !important;
+  box-shadow: 0 0 0 1px var(--tns-green);
+}
+
+[class*="avatarSpeaking"] {
+  border-color: var(--tns-green) !important;
+  box-shadow: 0 0 0 2px rgba(158, 206, 106, 0.5);
+}
+
+/* Images and spoilers ------------------------------------------------------ */
+[class*="spoilerContent"] {
+  background: var(--tns-bg-highlight);
+}
+
+[class*="spoilerContent"] [class*="hidden"] {
+  background: var(--tns-bg-highlight);
+}
+
+/* Quick switcher ----------------------------------------------------------- */
+[class*="quickswitcher"] {
+  background: var(--tns-bg) !important;
+}
+
+/* Server boost / nitro accents --------------------------------------------- */
+[class*="premiumPromo"],
+[class*="nitro"] {
+  --brand-experiment: var(--tns-purple);
+}
