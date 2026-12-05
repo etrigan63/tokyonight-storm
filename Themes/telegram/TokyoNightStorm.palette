@@ -1,0 +1,153 @@
+// Tokyo Night Storm for Telegram for macOS (native .palette)
+// Palette based on Tokyo Night Storm by folke (tokyonight.nvim).
+name = Tokyo Night Storm
+shortname = tokyonightstorm
+isDark = 1
+tinted = 0
+parent = nightAccent
+copyright = Tokyo Night Storm (inspired by folke)
+
+// Core surfaces and text
+basicAccent = #7AA2F7
+background = #1A1B26
+text = #C0CAF5
+grayText = #737AA2
+darkGrayText = #565F89
+lightGrayText = #A9B1D6
+listGrayText = #737AA2
+link = #7DCFFF
+accent = #7AA2F7
+redUI = #F7768E
+greenUI = #9ECE6A
+blackTransparent = #000000:0.60
+grayTransparent = #1F2335:0.75
+grayUI = #1F2335
+accentSelect = #3B4261
+selectText = #3B4261
+border = #292E42
+grayBackground = #24283B
+grayForeground = #292E42
+grayIcon = #737AA2
+accentIcon = #7AA2F7
+badgeMuted = #565F89
+badge = #7AA2F7
+indicatorColor = #C0CAF5
+selectMessage = #2F334D
+premium = #BB9AF7
+vibrant = #292E42:0.35
+focusAnimationColor = #7AA2F7
+
+// Code and monospace
+monospacedPre = #BB9AF7
+monospacedCode = #9ECE6A
+monospacedPreBubble_incoming = #D4BFFF
+monospacedPreBubble_outgoing = #E7DAFF
+monospacedCodeBubble_incoming = #B9E08E
+monospacedCodeBubble_outgoing = #D6EFB8
+
+// Message bubbles
+bubbleBackground_incoming = #1F2335
+bubbleBackground_outgoing = #2E4679
+bubbleBackgroundTop_outgoing = #2E4679
+bubbleBackgroundBottom_outgoing = #2E4679
+bubbleBorder_incoming = #1F2335
+bubbleBorder_outgoing = #2E4679
+selectTextBubble_incoming = #2F334D
+selectTextBubble_outgoing = #4F6FC7
+selectMessageBubble = #3B4261
+textBubble_incoming = #C0CAF5
+textBubble_outgoing = #C0CAF5
+grayTextBubble_incoming = #8B92B8
+grayTextBubble_outgoing = #B7C7F2
+grayIconBubble_incoming = #737AA2
+grayIconBubble_outgoing = #B7C7F2
+accentIconBubble_incoming = #7DCFFF
+accentIconBubble_outgoing = #B4F9F8
+linkBubble_incoming = #7DCFFF
+linkBubble_outgoing = #B4F9F8
+bubbleBackgroundHighlight_incoming = #2F334D
+bubbleBackgroundHighlight_outgoing = #3D59A1
+
+// Files, voice messages, previews
+fileActivityBackground = #3D59A1
+fileActivityForeground = #FFFFFF
+fileActivityBackgroundBubble_incoming = #3D59A1
+fileActivityBackgroundBubble_outgoing = #4F6FC7
+fileActivityForegroundBubble_incoming = #FFFFFF
+fileActivityForegroundBubble_outgoing = #FFFFFF
+waveformBackground = #565F89:0.70
+waveformForeground = #7AA2F7:0.90
+waveformBackgroundBubble_incoming = #414868
+waveformBackgroundBubble_outgoing = #4F5B78
+waveformForegroundBubble_incoming = #7DCFFF
+waveformForegroundBubble_outgoing = #C0CAF5
+webPreviewActivity = #7DCFFF
+webPreviewActivityBubble_incoming = #7DCFFF
+webPreviewActivityBubble_outgoing = #B4F9F8
+redBubble_incoming = #F7768E
+redBubble_outgoing = #F7768E
+greenBubble_incoming = #9ECE6A
+greenBubble_outgoing = #9ECE6A
+
+// Replies and disabled text
+chatReplyTitle = #7AA2F7
+chatReplyTextEnabled = #C0CAF5
+chatReplyTextDisabled = #565F89
+chatReplyTitleBubble_incoming = #7DCFFF
+chatReplyTitleBubble_outgoing = #B4F9F8
+chatReplyTextEnabledBubble_incoming = #C0CAF5
+chatReplyTextEnabledBubble_outgoing = #C0CAF5
+chatReplyTextDisabledBubble_incoming = #8B92B8
+chatReplyTextDisabledBubble_outgoing = #B7C7F2
+grayTextDisabled = #565F89
+grayTextDisabledBubble_incoming = #8B92B8
+grayTextDisabledBubble_outgoing = #B7C7F2
+
+// Group member names
+groupPeerNameRed = #F7768E
+groupPeerNameOrange = #FF9E64
+groupPeerNameViolet = #BB9AF7
+groupPeerNameGreen = #9ECE6A
+groupPeerNameCyan = #7DCFFF
+groupPeerNameLightBlue = #89B4FF
+groupPeerNameBlue = #7AA2F7
+
+// Peer avatar gradients
+peerAvatarRedTop = #D25468
+peerAvatarRedBottom = #B04456
+peerAvatarOrangeTop = #B0723C
+peerAvatarOrangeBottom = #8C582E
+peerAvatarVioletTop = #7C5AAD
+peerAvatarVioletBottom = #62448C
+peerAvatarGreenTop = #5F9447
+peerAvatarGreenBottom = #4A7438
+peerAvatarCyanTop = #389DB8
+peerAvatarCyanBottom = #2C7A94
+peerAvatarBlueTop = #4F6FC7
+peerAvatarBlueBottom = #3D59A1
+peerAvatarPinkTop = #D254B2
+peerAvatarPinkBottom = #B04496
+
+// Dates and swipe actions
+chatDateActive = #24283B
+chatDateText = #737AA2
+revealAction_neutral1_background = #3D59A1
+revealAction_neutral1_foreground = #FFFFFF
+revealAction_neutral2_background = #4F5B78
+revealAction_neutral2_foreground = #FFFFFF
+revealAction_destructive_background = #B04456
+revealAction_destructive_foreground = #FFFFFF
+revealAction_constructive_background = #4A7438
+revealAction_constructive_foreground = #FFFFFF
+revealAction_accent_background = #3D59A1
+revealAction_accent_foreground = #FFFFFF
+revealAction_warning_background = #8C6D2E
+revealAction_warning_foreground = #FFFFFF
+revealAction_inactive_background = #2F334D
+revealAction_inactive_foreground = #C0CAF5
+
+// Chat surfaces and wallpaper
+chatBackground = #1A1B26
+listBackground = #1F2335
+grayHighlight = #2F334D
+wallpaper = #1A1B26
