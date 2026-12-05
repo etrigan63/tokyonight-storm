@@ -10,7 +10,8 @@ There are two Telegram desktop-class apps, and they use different theme files:
 - **Telegram Desktop** (Windows, Linux, or the Desktop app on macOS) uses a
   ZIP-packaged `.tdesktop-theme`.
 - **Telegram for macOS** (the native app with **Settings → Appearance**) uses a
-  plain-text `.palette`.
+  plain-text `.palette` installed as a cloud theme through
+  [themes.telegram.org](https://themes.telegram.org).
 
 If your settings show **Chat Settings**, you have Telegram Desktop. If they show
 **Appearance**, you have Telegram for macOS.
@@ -34,17 +35,34 @@ background is preserved.
 
 File: `TokyoNightStorm.palette`
 
-1. Open `TokyoNightStorm.palette` (double-click it, or right-click →
-   **Open With → Telegram**).
-2. Telegram shows a theme preview — choose **Apply**.
+Telegram for macOS 13.x installs **cloud themes**, not loose palette files. A
+`.palette` cannot be applied by double-clicking it: the app registers no
+document type for `.palette`, so **Open With → Telegram** does nothing. The
+in-app **Update from File…** action only replaces the palette of a cloud theme
+you already own, so it appears to do nothing on a fresh install.
 
-If the file opens in another app instead:
+### Install through the Telegram Theme Editor
 
-1. Go to **Settings → Appearance**.
-2. Click **⋯** in the upper-right corner and choose **New theme**, then create
-   and save a placeholder theme.
-3. Right-click the created theme and choose **Edit → Update from file**, then
-   select `TokyoNightStorm.palette`.
+1. Open <https://themes.telegram.org> and log in with your phone number in
+   international format. Telegram sends the confirmation to your account.
+2. Open or create a **macOS** theme, then use **Import** and select
+   `TokyoNightStorm.palette` (the editor converts it to its own format).
+3. Press **Save**. The palette becomes one of your cloud themes and the editor
+   shows a `t.me/addtheme/…` link.
+4. In Telegram for macOS, go to **Settings → Appearance** and pick
+   **Tokyo Night Storm**. Cloud themes appear automatically; you can also open
+   the `t.me/addtheme/…` link. Changes are reflected immediately.
+
+To update the theme later, open it at themes.telegram.org, **Import** the
+revised palette, and **Save** again — every signed-in client updates.
+
+### Alternative: create it from inside the app
+
+**Settings → Appearance → New Theme** → name it and **Create**, then open it
+with **Edit** and choose **Create from File…** (or **Update from File…** if it
+already has a palette), select `TokyoNightStorm.palette`, and press **Save**.
+This creates the same cloud theme; the web editor is simply the more reliable
+route when the in-app picker does not pick up the file.
 
 The palette has `wallpaper = #1A1B26`, so it applies the Tokyo Night Storm chat
 background as a solid colour.
@@ -52,7 +70,8 @@ background as a solid colour.
 ## Package contents
 
 - `TokyoNightStorm.tdesktop-theme` — installable Telegram Desktop ZIP package.
-- `TokyoNightStorm.palette` — installable Telegram for macOS palette.
+- `TokyoNightStorm.palette` — Telegram for macOS palette (upload at
+  themes.telegram.org to create the cloud theme).
 - `src/colors.tdesktop-theme` — editable Telegram Desktop source palette.
 
 ## Rebuild Telegram Desktop package
